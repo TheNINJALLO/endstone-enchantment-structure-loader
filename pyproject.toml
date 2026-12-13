@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "endstone-enchantment-structure-loader"
-version = "1.1.10"
+version = "1.1.11"
 description = "Automatically converts special enchantment items into structures"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -22,7 +22,7 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
 ]
 dependencies = [
-    "endstone>=0.11.16,<0.12",
+    "endstone>=0.11.17,<0.12",
 ]
 
 [project.entry-points."endstone"]
